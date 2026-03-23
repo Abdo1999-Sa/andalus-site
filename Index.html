@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاندلس لتسليك المجاري</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tahoma", sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #0077ff, #00c6ff);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Contact */
+        .phone {
+            font-size: 26px;
+            color: #0077ff;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .call {
+            background: #0077ff;
+        }
+
+        .whatsapp {
+            background: #25d366;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>الاندلس لتسليك المجاري</h1>
+    <p>خدمة سريعة 24 ساعة بأحدث المعدات</p>
+</header>
+
+<section>
+    <h2>خدماتنا</h2>
+    <div class="services">
+        <div class="card">تسليك مجاري المنازل</div>
+        <div class="card">تسليك البيارات</div>
+        <div class="card">شفط وتنظيف الصرف</div>
+        <div class="card">كشف تسربات المياه</div>
+    </div>
+</section>
+
+<section>
+    <h2>اتصل بنا الآن</h2>
+    <p class="phone">0501014518</p>
+
+    <a class="btn call" href="tel:0501014518">📞 اتصال</a>
+    <a class="btn whatsapp" href="https://wa.me/966501014518">💬 واتساب</a>
+</section>
+
+<footer>
+    <p>© 2026 الاندلس لتسليك المجاري</p>
+</footer>
+
+</body>
+</html>
